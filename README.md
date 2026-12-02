@@ -2,6 +2,7 @@
 
 **CS344 Web Engineering – Assignment 1 (Client-side web application)**
 **Student number / assigned idea: #37 – Course Material Sharing Board**
+**Live app:** https://mrcarnot.github.io/cs344-assignment1-courseshare/
 **Instructor's additional rule / data variant:** _TODO: write the rule given by the instructor here and apply it (see "Assigned rule" below)._
 
 ## What it does
