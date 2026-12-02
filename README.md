@@ -9,17 +9,17 @@ A student can browse course notes, slides, past papers and links shared by class
 
 ## Setup (no backend, no build step)
 1. Download or clone this repository.
-2. Open `src/index.html` in any modern browser (double-click it).
-   - Optional local server: `cd src` then `python -m http.server 8000` and visit http://localhost:8000
+2. Open `index.html` in any modern browser (double-click it).
+   - Optional local server: `python -m http.server 8000` and visit http://localhost:8000
 3. Data is stored in the browser's `localStorage`. To reset to the sample data, clear site data (DevTools > Application > Clear storage).
 
 ## Requirements checklist
 | Requirement | Where |
 |---|---|
-| Semantic HTML only (header/nav/main/section/footer, labelled form) | `src/index.html` |
+| Semantic HTML only (header/nav/main/section/footer, labelled form) | `index.html` |
 | Form with browser validation (`required`, `type=url`, `type=number min/max`, `pattern`, `minlength`) | "Share a material" form |
-| Selectors, box model, Flexbox/Grid, 2 breakpoints (600px tablet, 960px desktop) | `src/styles.css` |
-| Variables, functions, arrays, conditionals, DOM events | `src/app.js` |
+| Selectors, box model, Flexbox/Grid, 2 breakpoints (600px tablet, 960px desktop) | `styles.css` |
+| Variables, functions, arrays, conditionals, DOM events | `app.js` |
 | Interaction 1: live search + course/type filter + sort | Browse section |
 | Interaction 2: validated sharing with duplicate check; calculated board summary; helpful toggle | Share + Summary |
 | Empty / invalid input handled | empty-state message, whitespace-only check, duplicate check, corrupted-storage fallback |
