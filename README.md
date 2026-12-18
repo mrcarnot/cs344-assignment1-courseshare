@@ -3,7 +3,6 @@
 **CS344 Web Engineering – Assignment 1 (Client-side web application)**
 **Student number / assigned idea: #37 – Course Material Sharing Board**
 **Live app:** https://mrcarnot.github.io/cs344-assignment1-courseshare/
-**Instructor's additional rule / data variant:** _TODO: write the rule given by the instructor here and apply it (see "Assigned rule" below)._
 
 ## What it does
 A student can browse course notes, slides, past papers and links shared by classmates, filter/search/sort them, mark materials as helpful, and share their own material through a validated form. See [DESIGN.md](DESIGN.md) for the user/problem, wireframes, WDLC stages and client-vs-server split.
@@ -30,9 +29,6 @@ A student can browse course notes, slides, past papers and links shared by class
 | Desktop | Tablet | Mobile |
 |---|---|---|
 | ![desktop](screenshots/desktop.png) | ![tablet](screenshots/tablet.png) | ![mobile](screenshots/mobile.png) |
-
-## Assigned rule
-_TODO: Add the instructor's additional rule/data variant for student #37 here and describe how it is implemented (it was not included in the files provided)._
 
 ## AI assistance and attribution
 - AI assistance (Claude Code) was used to help generate the code and documents; I reviewed it and must be able to explain and modify it.
